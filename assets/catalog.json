@@ -892,6 +892,171 @@
    "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/cards/vip_animal_card_15.webp.b64",
    "sha256": "eace441374d79160659838780d73461357edc4c90e2b7a93bbb77e1ef3386f9c",
    "fallbackResName": "vip_animal_card_15"
+  },
+  {
+   "itemId": "crest_vip_animal_01",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_01.webp",
+   "githubPath": "assets/crests/vip_crest_01.webp.b64",
+   "assetType": "image",
+   "bytes": 106256,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_01.webp.b64",
+   "sha256": "45ac6c0a6e2069a1f1c3fb6cfe2990486dba66a5cd3b56959d310e38bab4bcd9",
+   "fallbackResName": "vip_crest_01"
+  },
+  {
+   "itemId": "crest_vip_animal_02",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_02.webp",
+   "githubPath": "assets/crests/vip_crest_02.webp.b64",
+   "assetType": "image",
+   "bytes": 127918,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_02.webp.b64",
+   "sha256": "43597de507138e9355d858dd8305fe4701dc26531719256f0c312a70c67d4052",
+   "fallbackResName": "vip_crest_02"
+  },
+  {
+   "itemId": "crest_vip_animal_03",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_03.webp",
+   "githubPath": "assets/crests/vip_crest_03.webp.b64",
+   "assetType": "image",
+   "bytes": 120550,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_03.webp.b64",
+   "sha256": "78edcad70b3ea5a2d66154546298a13cb4b2a4c1dfce6670950817913ac06f3f",
+   "fallbackResName": "vip_crest_03"
+  },
+  {
+   "itemId": "crest_vip_animal_04",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_04.webp",
+   "githubPath": "assets/crests/vip_crest_04.webp.b64",
+   "assetType": "image",
+   "bytes": 140502,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_04.webp.b64",
+   "sha256": "e2241b593e827064df526dc8ccffce2830e20c30c5a416e778aa36d643fa26eb",
+   "fallbackResName": "vip_crest_04"
+  },
+  {
+   "itemId": "crest_vip_animal_05",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_05.webp",
+   "githubPath": "assets/crests/vip_crest_05.webp.b64",
+   "assetType": "image",
+   "bytes": 130586,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_05.webp.b64",
+   "sha256": "9624a0e8057e92c6a8aee66217d5a373b9e048c4e41c719c56cbb3c63cc20757",
+   "fallbackResName": "vip_crest_05"
+  },
+  {
+   "itemId": "crest_vip_animal_06",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_06.webp",
+   "githubPath": "assets/crests/vip_crest_06.webp.b64",
+   "assetType": "image",
+   "bytes": 133000,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_06.webp.b64",
+   "sha256": "67708f2cd36b47fac9cb4e67cca418e7b4ea7632f2c88145a1560b9fe25e7a63",
+   "fallbackResName": "vip_crest_06"
+  },
+  {
+   "itemId": "crest_vip_animal_07",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_07.webp",
+   "githubPath": "assets/crests/vip_crest_07.webp.b64",
+   "assetType": "image",
+   "bytes": 129848,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_07.webp.b64",
+   "sha256": "b55a76f851bc352d2fbb64dfb7f55b1159a998f1678220fa4185a7d32adf40eb",
+   "fallbackResName": "vip_crest_07"
+  },
+  {
+   "itemId": "crest_vip_animal_08",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_08.webp",
+   "githubPath": "assets/crests/vip_crest_08.webp.b64",
+   "assetType": "image",
+   "bytes": 121586,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_08.webp.b64",
+   "sha256": "34bb81b654dd81059150fafc3e043ea6d9af794b63e8fd892f8cfde7eff4f18e",
+   "fallbackResName": "vip_crest_08"
+  },
+  {
+   "itemId": "crest_vip_animal_09",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_09.webp",
+   "githubPath": "assets/crests/vip_crest_09.webp.b64",
+   "assetType": "image",
+   "bytes": 105060,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_09.webp.b64",
+   "sha256": "772ca631e68e5e79a8334c391e28d25605f748435af755d767b02ba23489988c",
+   "fallbackResName": "vip_crest_09"
+  },
+  {
+   "itemId": "crest_vip_animal_10",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_10.webp",
+   "githubPath": "assets/crests/vip_crest_10.webp.b64",
+   "assetType": "image",
+   "bytes": 132606,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_10.webp.b64",
+   "sha256": "f714d43c6bbe140bfd4349a438d04d47992a70a03b2adca5d9462a0c3125c591",
+   "fallbackResName": "vip_crest_10"
+  },
+  {
+   "itemId": "crest_vip_animal_11",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_11.webp",
+   "githubPath": "assets/crests/vip_crest_11.webp.b64",
+   "assetType": "image",
+   "bytes": 133010,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_11.webp.b64",
+   "sha256": "e3afd41c820aad144e72a115eeca7dbcfcf77b38dcfa6ddc79f67cd708d8d02e",
+   "fallbackResName": "vip_crest_11"
+  },
+  {
+   "itemId": "crest_vip_animal_12",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_12.webp",
+   "githubPath": "assets/crests/vip_crest_12.webp.b64",
+   "assetType": "image",
+   "bytes": 140630,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_12.webp.b64",
+   "sha256": "9abb07cc3069a9ab98c62f748f60a502c81ac56cce786d64282aca8fffa33b83",
+   "fallbackResName": "vip_crest_12"
+  },
+  {
+   "itemId": "crest_vip_animal_13",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_13.webp",
+   "githubPath": "assets/crests/vip_crest_13.webp.b64",
+   "assetType": "image",
+   "bytes": 158430,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_13.webp.b64",
+   "sha256": "924d60b910cc71ecc28573c0a65b6733b66a68d202af28f1267f448f05ca879c",
+   "fallbackResName": "vip_crest_13"
+  },
+  {
+   "itemId": "crest_vip_animal_14",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_14.webp",
+   "githubPath": "assets/crests/vip_crest_14.webp.b64",
+   "assetType": "image",
+   "bytes": 131288,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_14.webp.b64",
+   "sha256": "516f37915ce342b7e1b407cb33a3b0aee6f336e76fb86ae54ef7e0bb671ac537",
+   "fallbackResName": "vip_crest_14"
+  },
+  {
+   "itemId": "crest_vip_animal_15",
+   "category": "CRESTS",
+   "assetPath": "assets/crests/vip_crest_15.webp",
+   "githubPath": "assets/crests/vip_crest_15.webp.b64",
+   "assetType": "image",
+   "bytes": 163028,
+   "url": "https://raw.githubusercontent.com/mamod2013/sahrety-assets/main/assets/crests/vip_crest_15.webp.b64",
+   "sha256": "abe29aa2edd2c06de994cb8b9593bbe9d60b3d479772e2d78c1577ac4956c605",
+   "fallbackResName": "vip_crest_15"
   }
  ]
 }
